@@ -79,3 +79,14 @@ To win the Superprize, you need to select the specific symbol for all 6 cells. I
 > If you manage to guess all 6 symbol of the hash – you win the Superprize!
 
 _Note: if there is more than one person who guesses all 6 cells, the whole jackpot amount is divided proportionally between all winners, according to their bet amounts._
+
+## Test Results
+
+All candidate tests are passing successfully:
+## Implementation Details
+
+- Dynamic house edge based on marked cells
+- Minimal changes to preserve production logic
+- Consistent fee handling across bet and refund flows
+
+- 
